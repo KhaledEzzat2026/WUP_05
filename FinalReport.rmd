@@ -93,3 +93,5 @@ we can see that the chi-square test has a value of 15.6 with 1 degree of freedom
 # Discussion and Conclusion
 
 <!--Discussion and conclusion here.  If you found a relationship be sure to consider whether the relationship occurs because one of the variavbles causes the other, or whether they perhasps are related for some other reason.  Watch the chapter 6 videos from the GeorgeTown videos collection.!-->
+
+The goal for this study was to see if triUmpsal was an effective drug in treating aids for women. based on the results from the graph, numerical table, and inferential test we can see that women who take the drug have a higher percentage of getting aids (3.7%) compared to the women who take the placebo (2.4%). We also got the p-value and it was below 0.05 which means we can reject the null hypothesis. We can say that triUmpsal is not an effective drug in treating aids for women. However there could be other factors involved like sexuality, gender, race, diet, etc. This study was only done on women and could be different for men.
