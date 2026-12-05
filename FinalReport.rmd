@@ -62,12 +62,23 @@ basicCC <- ggplot(dd2,aes(x=treatment,y=prcnt*100,fill=infected))
 basicCC + geom_bar(stat="identity", position = "dodge")
 ```
 
-in the graph we can see that the women who used the drug have a higher percentage in getting infected with aides whereas the women with the placebo have a lower percentage. this could mean that our null hypothesis could be true.
+
+
+in the graph we can see that the women who used the drug have a higher percentage in getting infected with aides whereas the women with the placebo have a lower percentage. the count also seems to be relatively even so this means that there is no weird manipulation of higher numbers construing to one side. this could mean that our null hypothesis could be true.
 
 
 ### Numerical Descriptive Results
 
 <!--Numerical results go here. Use the numerical results to describe the patterns if any that exist in the data as focused toward the research question!-->
+
+```{r}
+table1 <- xtabs(~treatment + infected, data=female)
+rowPerc(table1)
+```
+
+
+we can see that the people who took the drug have a higher percentage in getting aids whereas the people who took the placebo didn't get aids as much. the ratio of people getting aids when using the drug is higher than the people who didn't take the drug.
+
 
 ## Inferential Results
 
