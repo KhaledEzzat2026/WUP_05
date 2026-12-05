@@ -25,7 +25,7 @@ $H_A$: triUmpsal is effective in treating aides for females.
 
 This data comes from a clinical trial in trying to treat aides with data on their sexuality, if they use the drug, if they're infected, and gender.
 
-treament is categorical and if they're infected is also categorical.
+treatment is categorical and if they're infected is also categorical.
 
 # Methods
 
@@ -43,6 +43,27 @@ only the female sub population will be used so we have to implement a code to fi
 ### Graphical Descriptive Results
 
 <!--Graphical results here.  Make sure to show your code.  Provide appropriate labels for axes, giving units if possible, and provide a good title for the graph, too.  Use the graphical results to describe the patterns if any that exist in the data as focused toward the research question. Bottom line is to explain the features of the graph that are relevant to conforming or departing to what is expected by your null hypothesis !-->
+
+```{r}
+female <- triUmp %>%
+  filter(gender == "F")
+
+dd2 <- female %>% group_by(treatment,infected) %>% summarize(count=n()) %>% mutate(prcnt=count/sum(count))
+
+
+# the group_by followed by summarize(count=n())
+
+basicC <- ggplot(dd2,aes(x=treatment,y=count,fill=infected))
+basicC + geom_bar(stat="identity",position="dodge")
+
+#Now for percentage plot
+
+basicCC <- ggplot(dd2,aes(x=treatment,y=prcnt*100,fill=infected)) 
+basicCC + geom_bar(stat="identity", position = "dodge")
+```
+
+in the graph we can see that the women who used the drug have a higher percentage in getting infected with aides whereas the women with the placebo have a lower percentage. this could mean that our null hypothesis could be true.
+
 
 ### Numerical Descriptive Results
 
