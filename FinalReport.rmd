@@ -31,6 +31,9 @@ treament is categorical and if they're infected is also categorical.
 
 <!--Decide on your methods:  use "variable analysis" or other appropriate descriptors.  Make sure to choose at least one graphical method and at least one numerical method. Discuss what data manipulations may be needed for example subsetting or other binning procedures and what sort of graphical displays and inferential tools will be used!-->
 
+only the female sub population will be used so we have to implement a code to filter out the males' data. we can do that by using the filter command found in the dplyr library.treatment and infected are both categorical variables so we'll have to use a bar graph to showcase our data. We will also have to use the chi-square test to determine whether there is a significant relationship between the two variables.
+
+
 # Results
 
 <!--Divide this section into two sub-sections:  One for your descriptive  results and one for your inferential results.!-->
