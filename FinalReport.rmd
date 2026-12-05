@@ -17,6 +17,16 @@ triUmp <-read.csv(file="triUmpsal.csv",header=TRUE)
 
 A new  preventative aides drug (triUmpsal) is under test in clinical trials. Consider only the females, does this drug seem effective?  Hint - use dplyr to obtain that subpopulation with the filter command.
 
+The research question : Is triUmpsal effective in treating aides for females?
+
+$H_0$: triUmpsal is not effective in treating aides for females.
+
+$H_A$: triUmpsal is effective in treating aides for females.
+
+This data comes from a clinical trial in trying to treat aides with data on their sexuality, if they use the drug, if they're infected, and gender.
+
+treament is categorical and if they're infected is also categorical.
+
 # Methods
 
 <!--Decide on your methods:  use "variable analysis" or other appropriate descriptors.  Make sure to choose at least one graphical method and at least one numerical method. Discuss what data manipulations may be needed for example subsetting or other binning procedures and what sort of graphical displays and inferential tools will be used!-->
